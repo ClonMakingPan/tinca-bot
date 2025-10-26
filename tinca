@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tinca 🌿</title>
+  <style>
+    body {
+      background-color: #eaf4ea;
+      color: #1a3c1a;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      margin-top: 10%;
+    }
+    h1 {
+      font-size: 3em;
+    }
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #57a773;
+      color: white;
+      border-radius: 12px;
+      text-decoration: none;
+    }
+    a:hover {
+      background: #468a5b;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌳 Meet Tinca!</h1>
+  <p>Your friendly nature-loving Discord bot 🌱</p>
+  <a href="https://discord.com/oauth2/authorize?client_id=TU_CLIENT_ID&scope=bot" target="_blank">Invite Tinca</a>
+</body>
+</html>
